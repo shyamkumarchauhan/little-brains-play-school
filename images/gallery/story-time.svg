@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Story time: an open book full of stars">
+<title>Story time: an open book full of stars</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3F6FF"/><stop offset="1" stop-color="#FFF8E7"/></linearGradient></defs>
+<style>
+.cl{animation:drift 9s ease-in-out infinite alternate}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 2.2s ease-in-out infinite}
+.tw:nth-of-type(2n){animation-delay:-1.1s}
+.sun{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
+.bob{animation:bob 3.4s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(26px)}}
+@keyframes tw{50%{transform:scale(.7);opacity:.6}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{to{transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="600" height="400" fill="url(#bg)"/>
+
+<rect width="600" height="400" fill="#283E6E"/>
+<polygon class="tw" points="90.0,60.0 92.6,66.4 99.5,66.9 94.3,71.4 95.9,78.1 90.0,74.5 84.1,78.1 85.7,71.4 80.5,66.9 87.4,66.4" fill="#fff"/><polygon class="tw" points="180.0,33.0 181.9,37.5 186.7,37.8 183.0,41.0 184.1,45.7 180.0,43.1 175.9,45.7 177.0,41.0 173.3,37.8 178.1,37.5" fill="#FFE66D"/><polygon class="tw" points="420.0,41.0 422.4,46.7 428.6,47.2 423.9,51.3 425.3,57.3 420.0,54.0 414.7,57.3 416.1,51.3 411.4,47.2 417.6,46.7" fill="#fff"/><polygon class="tw" points="520.0,88.0 523.2,95.6 531.4,96.3 525.1,101.7 527.1,109.7 520.0,105.4 512.9,109.7 514.9,101.7 508.6,96.3 516.8,95.6" fill="#FFE66D"/><polygon class="tw" points="300.0,24.0 301.6,27.8 305.7,28.1 302.6,30.8 303.5,34.9 300.0,32.7 296.5,34.9 297.4,30.8 294.3,28.1 298.4,27.8" fill="#fff"/><polygon class="tw" points="60.0,164.0 61.6,167.8 65.7,168.1 62.6,170.8 63.5,174.9 60.0,172.7 56.5,174.9 57.4,170.8 54.3,168.1 58.4,167.8" fill="#FFE66D"/>
+<circle cx="480" cy="80" r="34" fill="#FFE66D"/><circle cx="496" cy="70" r="30" fill="#283E6E"/>
+<path d="M300 140 Q 260 90 320 60 Q 360 40 340 0" stroke="#FFE66D" stroke-width="3" fill="none" stroke-dasharray="6 8"/>
+<polygon class="tw" points="240.0,118.0 245.8,132.0 260.9,133.2 249.4,143.1 252.9,157.8 240.0,149.9 227.1,157.8 230.6,143.1 219.1,133.2 234.2,132.0" fill="#FFE66D"/><polygon class="tw" points="360.0,102.0 364.8,113.4 377.1,114.4 367.7,122.5 370.6,134.6 360.0,128.1 349.4,134.6 352.3,122.5 342.9,114.4 355.2,113.4" fill="#EC407A"/><polygon class="tw" points="300.0,76.0 303.7,84.9 313.3,85.7 306.0,91.9 308.2,101.3 300.0,96.3 291.8,101.3 294.0,91.9 286.7,85.7 296.3,84.9" fill="#4ECDC4"/>
+<path d="M100 330 Q 200 290 300 320 V200 Q 200 170 100 210 Z" fill="#fff"/>
+<path d="M500 330 Q 400 290 300 320 V200 Q 400 170 500 210 Z" fill="#F5F5F5"/>
+<path d="M100 330 Q 200 290 300 320 Q 400 290 500 330 V345 Q 400 305 300 335 Q 200 305 100 345 Z" fill="#FF6B6B"/>
+<path d="M130 235 Q 200 215 280 231" stroke="#B0BEC5" stroke-width="5" fill="none"/><path d="M130 260 Q 200 240 280 256" stroke="#B0BEC5" stroke-width="5" fill="none"/><path d="M130 285 Q 200 265 280 281" stroke="#B0BEC5" stroke-width="5" fill="none"/>
+<path d="M320 231 Q 400 215 470 235" stroke="#B0BEC5" stroke-width="5" fill="none"/><path d="M320 256 Q 400 240 470 260" stroke="#B0BEC5" stroke-width="5" fill="none"/><path d="M320 281 Q 400 265 470 285" stroke="#B0BEC5" stroke-width="5" fill="none"/>
+<ellipse cx="300" cy="372" rx="240" ry="22" fill="#AB47BC" opacity="0.6"/>
+
+</svg>

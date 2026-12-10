@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Art and craft: palette, brushes, crayons and a rainbow">
+<title>Art and craft: palette, brushes, crayons and a rainbow</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFDF5"/><stop offset="1" stop-color="#FFF1F5"/></linearGradient></defs>
+<style>
+.cl{animation:drift 9s ease-in-out infinite alternate}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 2.2s ease-in-out infinite}
+.tw:nth-of-type(2n){animation-delay:-1.1s}
+.sun{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
+.bob{animation:bob 3.4s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(26px)}}
+@keyframes tw{50%{transform:scale(.7);opacity:.6}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{to{transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="600" height="400" fill="url(#bg)"/>
+
+<path d="M60 230 A150 150 0 0 1 360 230" stroke="#FF6B6B" stroke-width="16" fill="none"/><path d="M60 230 A134 134 0 0 1 328 230" stroke="#FFA726" stroke-width="16" fill="none"/><path d="M60 230 A118 118 0 0 1 296 230" stroke="#FFE66D" stroke-width="16" fill="none"/><path d="M60 230 A102 102 0 0 1 264 230" stroke="#66BB6A" stroke-width="16" fill="none"/><path d="M60 230 A86 86 0 0 1 232 230" stroke="#42A5F5" stroke-width="16" fill="none"/><path d="M60 230 A70 70 0 0 1 200 230" stroke="#AB47BC" stroke-width="16" fill="none"/>
+<g transform="translate(180 300)"><path d="M-110 0 C -110 -70 60 -90 100 -30 C 120 0 80 10 60 0 C 40 -10 30 20 50 40 C 70 70 -110 80 -110 0 Z" fill="#F5DEB3" stroke="#C8A97E" stroke-width="4"/>
+<circle cx="-70" cy="-20" r="14" fill="#FF6B6B"/><circle cx="-30" cy="-42" r="14" fill="#FFE66D"/><circle cx="15" cy="-45" r="14" fill="#42A5F5"/>
+<circle cx="-75" cy="22" r="14" fill="#66BB6A"/><circle cx="-35" cy="35" r="14" fill="#AB47BC"/></g>
+<g transform="rotate(-12 350 330)"><rect x="350" y="300" width="26" height="80" rx="4" fill="#FF6B6B"/><polygon points="350,300 376,300 363,275" fill="#FF6B6B"/><rect x="350" y="325" width="26" height="10" fill="#fff" opacity="0.6"/></g><g transform="rotate(-12 386 330)"><rect x="386" y="300" width="26" height="80" rx="4" fill="#FFA726"/><polygon points="386,300 412,300 399,275" fill="#FFA726"/><rect x="386" y="325" width="26" height="10" fill="#fff" opacity="0.6"/></g><g transform="rotate(-12 422 330)"><rect x="422" y="300" width="26" height="80" rx="4" fill="#FFE66D"/><polygon points="422,300 448,300 435,275" fill="#FFE66D"/><rect x="422" y="325" width="26" height="10" fill="#fff" opacity="0.6"/></g><g transform="rotate(-12 458 330)"><rect x="458" y="300" width="26" height="80" rx="4" fill="#66BB6A"/><polygon points="458,300 484,300 471,275" fill="#66BB6A"/><rect x="458" y="325" width="26" height="10" fill="#fff" opacity="0.6"/></g><g transform="rotate(-12 494 330)"><rect x="494" y="300" width="26" height="80" rx="4" fill="#42A5F5"/><polygon points="494,300 520,300 507,275" fill="#42A5F5"/><rect x="494" y="325" width="26" height="10" fill="#fff" opacity="0.6"/></g><g transform="rotate(-12 530 330)"><rect x="530" y="300" width="26" height="80" rx="4" fill="#AB47BC"/><polygon points="530,300 556,300 543,275" fill="#AB47BC"/><rect x="530" y="325" width="26" height="10" fill="#fff" opacity="0.6"/></g>
+<g transform="rotate(30 300 150)"><rect x="292" y="60" width="14" height="120" rx="6" fill="#8D6E63"/><rect x="290" y="170" width="18" height="16" fill="#BDBDBD"/>
+<path d="M290 186 Q 299 230 308 186 Z" fill="#EC407A"/></g>
+
+</svg>
