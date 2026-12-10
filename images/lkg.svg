@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="LKG: books, pencils and numbers">
+<title>LKG: books, pencils and numbers</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF4FF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+<style>
+.cl{animation:drift 9s ease-in-out infinite alternate}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 2.2s ease-in-out infinite}
+.tw:nth-of-type(2n){animation-delay:-1.1s}
+.sun{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
+.bob{animation:bob 3.4s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(26px)}}
+@keyframes tw{50%{transform:scale(.7);opacity:.6}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{to{transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="600" height="400" fill="url(#bg)"/>
+
+<g class="cl"><g fill="#fff" opacity="0.95" transform="translate(450 60) scale(1.0)"><ellipse cx="0" cy="0" rx="34" ry="20"/><ellipse cx="28" cy="-10" rx="26" ry="22"/><ellipse cx="56" cy="2" rx="28" ry="18"/></g></g>
+<rect x="0" y="320" width="600" height="80" fill="#D6EAF8"/>
+<path d="M120 300 Q 200 260 290 300 V180 Q 200 140 120 180 Z" fill="#fff" stroke="#42A5F5" stroke-width="6"/>
+<path d="M290 300 Q 380 260 460 300 V180 Q 380 140 290 180 Z" fill="#fff" stroke="#42A5F5" stroke-width="6"/>
+<text x="205" y="245" font-size="44" fill="#FF6B6B" text-anchor="middle" font-family="'Baloo 2','Comic Sans MS','Trebuchet MS',Arial,sans-serif" font-weight="700">A b</text>
+<text x="375" y="245" font-size="44" fill="#66BB6A" text-anchor="middle" font-family="'Baloo 2','Comic Sans MS','Trebuchet MS',Arial,sans-serif" font-weight="700">1 2</text>
+<g transform="rotate(-35 500 250)"><rect x="470" y="160" width="26" height="150" fill="#FFE66D"/><rect x="470" y="160" width="26" height="18" fill="#EC407A"/>
+<polygon points="470,310 496,310 483,340" fill="#F5CBA7"/><polygon points="478,328 488,328 483,340" fill="#2D3436"/></g>
+<circle cx="85" cy="290" r="34" fill="#FF6B6B"/><path d="M85 258 Q 92 240 104 236" stroke="#6D4C41" stroke-width="5" fill="none"/>
+<ellipse cx="102" cy="246" rx="12" ry="6" fill="#66BB6A"/>
+<rect x="60" y="90" width="56" height="56" rx="8" fill="#FFA726" stroke="#fff" stroke-width="4"/><text x="88.0" y="129.2" font-size="30.800000000000004" fill="#fff" text-anchor="middle" font-family="'Baloo 2','Comic Sans MS','Trebuchet MS',Arial,sans-serif" font-weight="700">3</text><rect x="135" y="70" width="56" height="56" rx="8" fill="#AB47BC" stroke="#fff" stroke-width="4"/><text x="163.0" y="109.19999999999999" font-size="30.800000000000004" fill="#fff" text-anchor="middle" font-family="'Baloo 2','Comic Sans MS','Trebuchet MS',Arial,sans-serif" font-weight="700">4</text>
+
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Little Brains Play School building">
+<title>Little Brains Play School building</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3F6FF"/><stop offset="1" stop-color="#FFF8E7"/></linearGradient></defs>
+<style>
+.cl{animation:drift 9s ease-in-out infinite alternate}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 2.2s ease-in-out infinite}
+.tw:nth-of-type(2n){animation-delay:-1.1s}
+.sun{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
+.bob{animation:bob 3.4s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(26px)}}
+@keyframes tw{50%{transform:scale(.7);opacity:.6}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{to{transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="600" height="400" fill="url(#bg)"/>
+
+<g class="sun"><g stroke="#FFA726" stroke-width="5" stroke-linecap="round"><line x1="558.0" y1="70.0" x2="570.0" y2="70.0"/><line x1="552.9" y1="89.0" x2="563.3" y2="95.0"/><line x1="539.0" y1="102.9" x2="545.0" y2="113.3"/><line x1="520.0" y1="108.0" x2="520.0" y2="120.0"/><line x1="501.0" y1="102.9" x2="495.0" y2="113.3"/><line x1="487.1" y1="89.0" x2="476.7" y2="95.0"/><line x1="482.0" y1="70.0" x2="470.0" y2="70.0"/><line x1="487.1" y1="51.0" x2="476.7" y2="45.0"/><line x1="501.0" y1="37.1" x2="495.0" y2="26.7"/><line x1="520.0" y1="32.0" x2="520.0" y2="20.0"/><line x1="539.0" y1="37.1" x2="545.0" y2="26.7"/><line x1="552.9" y1="51.0" x2="563.3" y2="45.0"/></g><circle cx="520" cy="70" r="30" fill="#FFE66D" stroke="#FFA726" stroke-width="4"/></g><g class="cl"><g fill="#fff" opacity="0.95" transform="translate(60 70) scale(1.0)"><ellipse cx="0" cy="0" rx="34" ry="20"/><ellipse cx="28" cy="-10" rx="26" ry="22"/><ellipse cx="56" cy="2" rx="28" ry="18"/></g></g><g class="cl"><g fill="#fff" opacity="0.95" transform="translate(330 50) scale(0.8)"><ellipse cx="0" cy="0" rx="34" ry="20"/><ellipse cx="28" cy="-10" rx="26" ry="22"/><ellipse cx="56" cy="2" rx="28" ry="18"/></g></g>
+<path d="M0 330 Q 150 305 300 330 T 600 330 V 400 H 0 Z" fill="#66BB6A"/><path d="M0 355 Q 150 335 300 355 T 600 355 V 400 H 0 Z" fill="#4CAF50"/>
+<rect x="160" y="160" width="280" height="190" rx="8" fill="#FFE66D"/>
+<polygon points="140,165 300,70 460,165" fill="#FF6B6B"/>
+<circle cx="300" cy="125" r="20" fill="#fff"/><circle cx="300" cy="125" r="14" fill="#42A5F5"/>
+<line x1="300" y1="125" x2="300" y2="115" stroke="#fff" stroke-width="3"/><line x1="300" y1="125" x2="308" y2="128" stroke="#fff" stroke-width="3"/>
+<rect x="190" y="166" width="220" height="22" rx="11" fill="#4ECDC4"/>
+<text x="300" y="183" font-size="12.5" fill="#fff" text-anchor="middle" font-family="'Baloo 2','Comic Sans MS','Trebuchet MS',Arial,sans-serif" font-weight="700">LITTLE BRAINS PLAY SCHOOL</text>
+<rect x="190" y="190" width="46" height="40" rx="6" fill="#BDE7FF" stroke="#fff" stroke-width="5"/><rect x="190" y="255" width="46" height="40" rx="6" fill="#BDE7FF" stroke="#fff" stroke-width="5"/><rect x="355" y="190" width="46" height="40" rx="6" fill="#BDE7FF" stroke="#fff" stroke-width="5"/><rect x="355" y="255" width="46" height="40" rx="6" fill="#BDE7FF" stroke="#fff" stroke-width="5"/>
+<rect x="270" y="260" width="60" height="90" rx="30 30 0 0" fill="#FFA726"/>
+<path d="M270 290 A30 30 0 0 1 330 290 V350 H270 Z" fill="#FFA726"/><circle cx="318" cy="310" r="4" fill="#fff"/>
+<line x1="460" y1="350" x2="460" y2="200" stroke="#8D6E63" stroke-width="5"/>
+<polygon points="462,200 505,213 462,226" fill="#EC407A"/>
+<rect x="60" y="270" width="16" height="80" fill="#8D6E63"/><circle cx="68" cy="250" r="42" fill="#66BB6A"/><circle cx="45" cy="270" r="26" fill="#57A85B"/>
+<circle cx="56" cy="238" r="6" fill="#FF6B6B"/><circle cx="85" cy="262" r="6" fill="#FF6B6B"/>
+<rect x="475" y="325" width="8" height="30" rx="3" fill="#fff"/><rect x="497" y="325" width="8" height="30" rx="3" fill="#fff"/><rect x="519" y="325" width="8" height="30" rx="3" fill="#fff"/><rect x="541" y="325" width="8" height="30" rx="3" fill="#fff"/><rect x="563" y="325" width="8" height="30" rx="3" fill="#fff"/><rect x="585" y="325" width="8" height="30" rx="3" fill="#fff"/>
+<rect x="470" y="333" width="130" height="6" fill="#fff"/>
+
+</svg>

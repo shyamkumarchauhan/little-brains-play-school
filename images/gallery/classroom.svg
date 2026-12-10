@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Classroom with a blackboard and desks">
+<title>Classroom with a blackboard and desks</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6D9"/><stop offset="1" stop-color="#FFEFC2"/></linearGradient></defs>
+<style>
+.cl{animation:drift 9s ease-in-out infinite alternate}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 2.2s ease-in-out infinite}
+.tw:nth-of-type(2n){animation-delay:-1.1s}
+.sun{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
+.bob{animation:bob 3.4s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(26px)}}
+@keyframes tw{50%{transform:scale(.7);opacity:.6}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{to{transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="600" height="400" fill="url(#bg)"/>
+
+<rect x="0" y="360" width="600" height="40" fill="#D7B899"/>
+<rect x="110" y="50" width="380" height="200" rx="10" fill="#8D6E63"/><rect x="124" y="64" width="352" height="172" rx="6" fill="#2E7D5B"/>
+<text x="200" y="140" font-size="52" fill="#fff" text-anchor="middle" font-family="'Baloo 2','Comic Sans MS','Trebuchet MS',Arial,sans-serif" font-weight="700">ABC</text>
+<text x="400" y="140" font-size="52" fill="#FFE66D" text-anchor="middle" font-family="'Baloo 2','Comic Sans MS','Trebuchet MS',Arial,sans-serif" font-weight="700">123</text>
+<path d="M160 190 Q 300 160 440 190" stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="10 8"/>
+<rect x="230" y="236" width="140" height="10" rx="4" fill="#A1887F"/><rect x="250" y="230" width="30" height="8" rx="3" fill="#fff"/>
+<circle cx="545" cy="90" r="34" fill="#fff" stroke="#42A5F5" stroke-width="6"/><path d="M545 90 V68 M545 90 L560 98" stroke="#2D3436" stroke-width="4" stroke-linecap="round"/>
+<rect x="60" y="300" width="100" height="16" rx="5" fill="#FF6B6B"/><rect x="70" y="316" width="8" height="44" fill="#8D6E63"/><rect x="142" y="316" width="8" height="44" fill="#8D6E63"/><rect x="250" y="300" width="100" height="16" rx="5" fill="#4ECDC4"/><rect x="260" y="316" width="8" height="44" fill="#8D6E63"/><rect x="332" y="316" width="8" height="44" fill="#8D6E63"/><rect x="440" y="300" width="100" height="16" rx="5" fill="#FFA726"/><rect x="450" y="316" width="8" height="44" fill="#8D6E63"/><rect x="522" y="316" width="8" height="44" fill="#8D6E63"/>
+<g transform="rotate(0 97.0 292.0)"><rect x="80" y="284" width="34" height="16" rx="5" fill="#42A5F5"/><rect x="86" y="288" width="24" height="8" rx="3" fill="#fff" opacity="0.25"/></g><g transform="rotate(0 307.0 292.0)"><rect x="290" y="284" width="34" height="16" rx="5" fill="#EC407A"/><rect x="296" y="288" width="24" height="8" rx="3" fill="#fff" opacity="0.25"/></g><g transform="rotate(0 487.0 292.0)"><rect x="470" y="284" width="34" height="16" rx="5" fill="#66BB6A"/><rect x="476" y="288" width="24" height="8" rx="3" fill="#fff" opacity="0.25"/></g>
+
+</svg>

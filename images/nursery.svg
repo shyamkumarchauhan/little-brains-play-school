@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Nursery: growing plants and butterflies">
+<title>Nursery: growing plants and butterflies</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0F7F5"/><stop offset="1" stop-color="#F1FFF0"/></linearGradient></defs>
+<style>
+.cl{animation:drift 9s ease-in-out infinite alternate}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 2.2s ease-in-out infinite}
+.tw:nth-of-type(2n){animation-delay:-1.1s}
+.sun{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
+.bob{animation:bob 3.4s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(26px)}}
+@keyframes tw{50%{transform:scale(.7);opacity:.6}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{to{transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="600" height="400" fill="url(#bg)"/>
+
+<g class="sun"><g stroke="#FFA726" stroke-width="5" stroke-linecap="round"><line x1="116.0" y1="70.0" x2="128.0" y2="70.0"/><line x1="111.2" y1="88.0" x2="121.6" y2="94.0"/><line x1="98.0" y1="101.2" x2="104.0" y2="111.6"/><line x1="80.0" y1="106.0" x2="80.0" y2="118.0"/><line x1="62.0" y1="101.2" x2="56.0" y2="111.6"/><line x1="48.8" y1="88.0" x2="38.4" y2="94.0"/><line x1="44.0" y1="70.0" x2="32.0" y2="70.0"/><line x1="48.8" y1="52.0" x2="38.4" y2="46.0"/><line x1="62.0" y1="38.8" x2="56.0" y2="28.4"/><line x1="80.0" y1="34.0" x2="80.0" y2="22.0"/><line x1="98.0" y1="38.8" x2="104.0" y2="28.4"/><line x1="111.2" y1="52.0" x2="121.6" y2="46.0"/></g><circle cx="80" cy="70" r="28" fill="#FFE66D" stroke="#FFA726" stroke-width="4"/></g><g class="cl"><g fill="#fff" opacity="0.95" transform="translate(420 60) scale(1.0)"><ellipse cx="0" cy="0" rx="34" ry="20"/><ellipse cx="28" cy="-10" rx="26" ry="22"/><ellipse cx="56" cy="2" rx="28" ry="18"/></g></g>
+<rect x="0" y="350" width="600" height="50" fill="#C8E6C9"/>
+<path d="M150 180 V300" stroke="#66BB6A" stroke-width="7"/><ellipse cx="128" cy="234.0" rx="24" ry="11" fill="#66BB6A" transform="rotate(-30 128 234.0)"/><ellipse cx="172" cy="210.0" rx="24" ry="11" fill="#7CCB7F" transform="rotate(30 172 210.0)"/><circle cx="150" cy="180" r="16" fill="#EC407A"/><circle cx="150" cy="180" r="7" fill="#FFE66D"/><path d="M110 300 H190 L180 360 H120 Z" fill="#E07A5F"/><rect x="106" y="292" width="88" height="16" rx="5" fill="#F2A07B"/><path d="M300 130 V300" stroke="#66BB6A" stroke-width="7"/><ellipse cx="278" cy="206.5" rx="24" ry="11" fill="#66BB6A" transform="rotate(-30 278 206.5)"/><ellipse cx="322" cy="172.5" rx="24" ry="11" fill="#7CCB7F" transform="rotate(30 322 172.5)"/><circle cx="300" cy="130" r="16" fill="#AB47BC"/><circle cx="300" cy="130" r="7" fill="#FFE66D"/><path d="M260 300 H340 L330 360 H270 Z" fill="#E07A5F"/><rect x="256" y="292" width="88" height="16" rx="5" fill="#F2A07B"/><path d="M450 200 V300" stroke="#66BB6A" stroke-width="7"/><ellipse cx="428" cy="245.0" rx="24" ry="11" fill="#66BB6A" transform="rotate(-30 428 245.0)"/><ellipse cx="472" cy="225.0" rx="24" ry="11" fill="#7CCB7F" transform="rotate(30 472 225.0)"/><circle cx="450" cy="200" r="16" fill="#FFA726"/><circle cx="450" cy="200" r="7" fill="#FFE66D"/><path d="M410 300 H490 L480 360 H420 Z" fill="#E07A5F"/><rect x="406" y="292" width="88" height="16" rx="5" fill="#F2A07B"/>
+<g transform="translate(230 110)"><ellipse cx="-10" cy="0" rx="12" ry="16" fill="#4ECDC4"/><ellipse cx="10" cy="0" rx="12" ry="16" fill="#4ECDC4"/><rect x="-2" y="-12" width="4" height="24" rx="2" fill="#2D3436"/></g><g transform="translate(390 150)"><ellipse cx="-10" cy="0" rx="12" ry="16" fill="#EC407A"/><ellipse cx="10" cy="0" rx="12" ry="16" fill="#EC407A"/><rect x="-2" y="-12" width="4" height="24" rx="2" fill="#2D3436"/></g><g transform="translate(520 90)"><ellipse cx="-10" cy="0" rx="12" ry="16" fill="#FFE66D"/><ellipse cx="10" cy="0" rx="12" ry="16" fill="#FFE66D"/><rect x="-2" y="-12" width="4" height="24" rx="2" fill="#2D3436"/></g>
+
+</svg>

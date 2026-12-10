@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Graduation Day: cap, diploma and confetti">
+<title>Graduation Day: cap, diploma and confetti</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDE7F6"/><stop offset="1" stop-color="#FFF8E7"/></linearGradient></defs>
+<style>
+.cl{animation:drift 9s ease-in-out infinite alternate}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 2.2s ease-in-out infinite}
+.tw:nth-of-type(2n){animation-delay:-1.1s}
+.sun{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
+.bob{animation:bob 3.4s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(26px)}}
+@keyframes tw{50%{transform:scale(.7);opacity:.6}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{to{transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="600" height="400" fill="url(#bg)"/>
+
+<rect x="404" y="21" width="9" height="5" rx="2" fill="#FF6B6B" transform="rotate(0 404 21)"/><rect x="538" y="215" width="9" height="5" rx="2" fill="#4ECDC4" transform="rotate(37 538 215)"/><rect x="192" y="229" width="9" height="5" rx="2" fill="#FFE66D" transform="rotate(74 192 229)"/><rect x="326" y="123" width="9" height="5" rx="2" fill="#42A5F5" transform="rotate(111 326 123)"/><rect x="100" y="137" width="9" height="5" rx="2" fill="#AB47BC" transform="rotate(148 100 137)"/><rect x="354" y="151" width="9" height="5" rx="2" fill="#FFA726" transform="rotate(5 354 151)"/><rect x="368" y="165" width="9" height="5" rx="2" fill="#EC407A" transform="rotate(42 368 165)"/><rect x="502" y="239" width="9" height="5" rx="2" fill="#FF6B6B" transform="rotate(79 502 239)"/><rect x="156" y="253" width="9" height="5" rx="2" fill="#4ECDC4" transform="rotate(116 156 253)"/><rect x="530" y="267" width="9" height="5" rx="2" fill="#FFE66D" transform="rotate(153 530 267)"/><rect x="304" y="281" width="9" height="5" rx="2" fill="#42A5F5" transform="rotate(10 304 281)"/><rect x="78" y="55" width="9" height="5" rx="2" fill="#AB47BC" transform="rotate(47 78 55)"/><rect x="572" y="129" width="9" height="5" rx="2" fill="#FFA726" transform="rotate(84 572 129)"/><rect x="346" y="23" width="9" height="5" rx="2" fill="#EC407A" transform="rotate(121 346 23)"/><rect x="0" y="277" width="9" height="5" rx="2" fill="#FF6B6B" transform="rotate(158 0 277)"/><rect x="134" y="111" width="9" height="5" rx="2" fill="#4ECDC4" transform="rotate(15 134 111)"/><rect x="148" y="125" width="9" height="5" rx="2" fill="#FFE66D" transform="rotate(52 148 125)"/><rect x="162" y="259" width="9" height="5" rx="2" fill="#42A5F5" transform="rotate(89 162 259)"/><rect x="416" y="273" width="9" height="5" rx="2" fill="#AB47BC" transform="rotate(126 416 273)"/><rect x="430" y="287" width="9" height="5" rx="2" fill="#FFA726" transform="rotate(163 430 287)"/><rect x="444" y="61" width="9" height="5" rx="2" fill="#EC407A" transform="rotate(20 444 61)"/><rect x="578" y="75" width="9" height="5" rx="2" fill="#FF6B6B" transform="rotate(57 578 75)"/><rect x="472" y="149" width="9" height="5" rx="2" fill="#4ECDC4" transform="rotate(94 472 149)"/><rect x="6" y="163" width="9" height="5" rx="2" fill="#FFE66D" transform="rotate(131 6 163)"/><rect x="260" y="117" width="9" height="5" rx="2" fill="#42A5F5" transform="rotate(168 260 117)"/><rect x="34" y="191" width="9" height="5" rx="2" fill="#AB47BC" transform="rotate(25 34 191)"/><rect x="528" y="25" width="9" height="5" rx="2" fill="#FFA726" transform="rotate(62 528 25)"/><rect x="62" y="39" width="9" height="5" rx="2" fill="#EC407A" transform="rotate(99 62 39)"/><rect x="316" y="173" width="9" height="5" rx="2" fill="#FF6B6B" transform="rotate(136 316 173)"/><rect x="450" y="7" width="9" height="5" rx="2" fill="#4ECDC4" transform="rotate(173 450 7)"/><rect x="224" y="201" width="9" height="5" rx="2" fill="#FFE66D" transform="rotate(30 224 201)"/><rect x="238" y="155" width="9" height="5" rx="2" fill="#42A5F5" transform="rotate(67 238 155)"/><rect x="372" y="289" width="9" height="5" rx="2" fill="#AB47BC" transform="rotate(104 372 289)"/><rect x="146" y="183" width="9" height="5" rx="2" fill="#FFA726" transform="rotate(141 146 183)"/>
+<g transform="rotate(-12 300 150)"><polygon points="300,70 450,130 300,190 150,130" fill="#2D3436"/>
+<path d="M220 160 V210 Q 300 245 380 210 V160 L300 190 Z" fill="#3D4549"/>
+<path d="M300 130 L430 150 V210" stroke="#FFE66D" stroke-width="5" fill="none"/><circle cx="430" cy="218" r="10" fill="#FFE66D"/></g>
+<g transform="rotate(-8 300 320)"><rect x="170" y="290" width="260" height="60" rx="30" fill="#FFF8E1" stroke="#E0C88A" stroke-width="4"/>
+<ellipse cx="170" cy="320" rx="16" ry="30" fill="#F5E6B8"/><rect x="285" y="288" width="30" height="64" fill="#FF6B6B"/>
+<path d="M300 352 L285 385 M300 352 L315 385" stroke="#FF6B6B" stroke-width="8"/></g>
+<polygon class="tw" points="90.0,68.0 95.8,82.0 110.9,83.2 99.4,93.1 102.9,107.8 90.0,99.9 77.1,107.8 80.6,93.1 69.1,83.2 84.2,82.0" fill="#FFE66D"/><polygon class="tw" points="520.0,250.0 525.3,262.7 539.0,263.8 528.6,272.8 531.8,286.2 520.0,279.0 508.2,286.2 511.4,272.8 501.0,263.8 514.7,262.7" fill="#EC407A"/>
+
+</svg>
